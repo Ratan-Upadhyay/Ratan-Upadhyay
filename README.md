@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Ratan Upadhyay: Data Science, Generative AI and AI Agents" src="assets/banner-light.svg" width="100%">
-</picture>
+<img alt="Ratan Upadhyay: Data Science, Machine Learning, Generative AI and AI Agents" src="assets/banner.svg" width="100%">
 
 ### Hi, I'm Ratan 👋
 
@@ -10,18 +7,18 @@ I'm a **Data Science Subject Matter Expert at Securium Solutions**. I design AI 
 <a href="https://www.linkedin.com/in/ratan-upadhyay-a012b6263"><img src="assets/skills/linkedin.svg" height="34" alt="LinkedIn"></a>
 <a href="https://securiumacademy.com"><img src="assets/skills/securium-academy.svg" height="34" alt="Securium Academy"></a>
 
-## Projects
+<h2><img src="assets/heading-projects.svg" height="48" alt="Projects"></h2>
 
-<a href="https://github.com/Ratan-Upadhyay/upi-fraud-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/upi-fraud-detection-dark.png"><img src="assets/cards/upi-fraud-detection-light.png" width="410" alt="UPI fraud detection: Checks a payment before the money leaves, and shows the reasons."></picture></a>
-<a href="https://github.com/Ratan-Upadhyay/policy-rag-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/policy-rag-assistant-dark.png"><img src="assets/cards/policy-rag-assistant-light.png" width="410" alt="Company policy assistant: Answers with the source, and refuses when the policies have no answer."></picture></a>
-<a href="https://github.com/Ratan-Upadhyay/sales-lead-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sales-lead-agent-dark.png"><img src="assets/cards/sales-lead-agent-light.png" width="410" alt="Sales lead agent: Scores leads with clear rules and drafts a reply for a person to check."></picture></a>
-<a href="https://github.com/Ratan-Upadhyay/loan-default-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/loan-default-prediction-dark.png"><img src="assets/cards/loan-default-prediction-light.png" width="410" alt="Loan default prediction: Ranks loan files by risk, explains each decision and checks fairness."></picture></a>
-<a href="https://github.com/Ratan-Upadhyay/ipl-data-story"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ipl-data-story-dark.png"><img src="assets/cards/ipl-data-story-light.png" width="410" alt="IPL data story: Does the toss decide the match? 1,243 matches against 10,000 simulations."></picture></a>
-<a href="https://github.com/Ratan-Upadhyay/Linear-Regression-on-Original-car-data-set"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/used-car-prices-dark.png"><img src="assets/cards/used-car-prices-light.png" width="410" alt="Used car price prediction: Linear regression on 301 cars. Test R² is 0.877."></picture></a>
+<a href="https://github.com/Ratan-Upadhyay/upi-fraud-detection"><img src="assets/cards/upi-fraud-detection.png" width="410" alt="UPI fraud detection: Checks a payment before the money leaves, and shows the reasons."></a>
+<a href="https://github.com/Ratan-Upadhyay/policy-rag-assistant"><img src="assets/cards/policy-rag-assistant.png" width="410" alt="Company policy assistant: Answers with the source, and refuses when the policies have no answer."></a>
+<a href="https://github.com/Ratan-Upadhyay/sales-lead-agent"><img src="assets/cards/sales-lead-agent.png" width="410" alt="Sales lead agent: Scores leads with clear rules and drafts a reply for a person to check."></a>
+<a href="https://github.com/Ratan-Upadhyay/loan-default-prediction"><img src="assets/cards/loan-default-prediction.png" width="410" alt="Loan default prediction: Ranks loan files by risk, explains each decision and checks fairness."></a>
+<a href="https://github.com/Ratan-Upadhyay/ipl-data-story"><img src="assets/cards/ipl-data-story.png" width="410" alt="IPL data story: Does the toss decide the match? 1,243 matches against 10,000 simulations."></a>
+<a href="https://github.com/Ratan-Upadhyay/Linear-Regression-on-Original-car-data-set"><img src="assets/cards/used-car-prices.png" width="410" alt="Used car price prediction: Linear regression on 301 cars. Test R² is 0.877."></a>
 
 Also: [startup profit prediction](https://github.com/Ratan-Upadhyay/Machine-learning-linear-regression-on-50_Startups_dataset) with linear regression.
 
-## What I work with
+<h2><img src="assets/heading-skills.svg" height="48" alt="What I work with"></h2>
 
 **Data**<br>
 <img src="assets/skills/python.svg" height="34" alt="Python">
@@ -48,3 +45,5 @@ Also: [startup profit prediction](https://github.com/Ratan-Upadhyay/Machine-lear
 <img src="assets/skills/docker.svg" height="34" alt="Docker">
 <img src="assets/skills/mlflow.svg" height="34" alt="MLflow">
 <img src="assets/skills/github-actions.svg" height="34" alt="GitHub Actions">
+
+<img src="assets/footer.svg" width="100%" alt="">
