@@ -15,6 +15,7 @@ I'm a **Data Science Subject Matter Expert at Securium Solutions**. I design AI 
 | **[Company policy assistant](https://github.com/Ratan-Upadhyay/policy-rag-assistant)** | RAG assistant that answers with the source, and refuses when the policies have no answer |
 | **[Sales lead agent](https://github.com/Ratan-Upadhyay/sales-lead-agent)** | LangGraph agent that scores leads with clear rules and drafts a reply |
 | **[Loan default prediction](https://github.com/Ratan-Upadhyay/loan-default-prediction)** | Ranks loan files by risk, explains each decision and checks fairness |
+| **[IPL data story](https://github.com/Ratan-Upadhyay/ipl-data-story)** | Does the toss decide the match? 1,243 matches against 10,000 simulations |
 
 Earlier work: [used car prices](https://github.com/Ratan-Upadhyay/Linear-Regression-on-Original-car-data-set) and [startup profit](https://github.com/Ratan-Upadhyay/Machine-learning-linear-regression-on-50_Startups_dataset) with linear regression.
 
