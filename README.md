@@ -9,9 +9,14 @@ I'm a **Data Science Subject Matter Expert at Securium Solutions**. I design AI 
 
 ## Projects
 
-**[Used car price prediction](https://github.com/Ratan-Upadhyay/Linear-Regression-on-Original-car-data-set)**: linear regression on 301 cars, with data exploration, feature encoding and Ridge and Lasso tuning. R² on test data: 0.877.
+| Project | What it does |
+|---|---|
+| **[UPI fraud detection](https://github.com/Ratan-Upadhyay/upi-fraud-detection)** | Checks a payment before the money leaves, with an API, a demo page and the reasons |
+| **[Company policy assistant](https://github.com/Ratan-Upadhyay/policy-rag-assistant)** | RAG assistant that answers with the source, and refuses when the policies have no answer |
+| **[Sales lead agent](https://github.com/Ratan-Upadhyay/sales-lead-agent)** | LangGraph agent that scores leads with clear rules and drafts a reply |
+| **[Loan default prediction](https://github.com/Ratan-Upadhyay/loan-default-prediction)** | Ranks loan files by risk, explains each decision and checks fairness |
 
-**[Startup profit prediction](https://github.com/Ratan-Upadhyay/Machine-learning-linear-regression-on-50_Startups_dataset)**: how R&D, administration and marketing spending relate to profit. R² on test data: 0.935, on a small dataset of 50 startups.
+Earlier work: [used car prices](https://github.com/Ratan-Upadhyay/Linear-Regression-on-Original-car-data-set) and [startup profit](https://github.com/Ratan-Upadhyay/Machine-learning-linear-regression-on-50_Startups_dataset) with linear regression.
 
 ## What I work with
 
